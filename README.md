@@ -30,7 +30,7 @@ model. It keeps the result only if a verification command passes.
 [tri-ai.arditmishra.com](https://tri-ai.arditmishra.com): send one task, get back one link.
 Type a small task in the box (a tip splitter, a pomodoro timer, a codon usage calculator). A
 local model plans it, free hosted models build and review it, and you get a preview link that
-lasts 24 hours. Free models only, one build a day without an invite code, about three minutes a
+lasts 24 hours. Free models only, three builds a day, about three minutes a
 run. The box pauses itself when the build host is offline.
 
 The same page replays one real run step by step and shows counts read live from the private
